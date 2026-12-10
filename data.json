@@ -199,10 +199,10 @@
   ],
   "settings": {
     "tryb_przebudowy": "nie",
-    "cena_custom": 120,
-    "cena_slab": 50,
-    "cena_kopia": 40,
+    "cena_custom": 70,
+    "cena_slab": 40,
+    "cena_kopia": 30,
     "cena_toploader_custom": 15
   },
-  "lastUpdate": "10.12.2026, 10:37:42"
+  "lastUpdate": "10.12.2026, 18:33:21"
 }
